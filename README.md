@@ -1,15 +1,21 @@
-# Página de Receita — Cupcake de Café com Chantilly
+# 🍰 Página de Receita — Cupcake de Café com Chantilly
 
 **Página web estática que apresenta uma receita completa**, com imagem de destaque, ingredientes e modo de preparo. Projeto desenvolvido para praticar a estruturação em HTML e a estilização com CSS, em visual acolhedor com tons de café e fonte serifada.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Google Fonts](https://img.shields.io/badge/Google%20Fonts-Alice-4285f4?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Concluído%20%7C%20Responsividade%20em%20ajuste-f59e0b?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Online-2ea44f?style=flat-square)
 
 > **English version:** A static recipe page (coffee cupcakes with whipped cream) built with semantic HTML and CSS — content sections, ingredient list, preparation steps and a styled card layout.
 
 ---
+
+## 🔗 Acesso online
+
+- **GitHub Pages:** https://ademirsandrini.github.io/pagina_de_receita/
+
+![Pré-visualização da página — cupcake de café com chantilly](assets/main-image.jpg)
 
 ## 📋 Sobre o projeto
 
@@ -25,7 +31,7 @@ Página de prática desenvolvida com acompanhamento da **Rocketseat (Discover/Ex
 | Seção | Conteúdo |
 | --- | --- |
 | **Sobre a receita** | Título, descrição curta, tempo de preparo, rendimento e nível de dificuldade |
-| **Ingredientes** | Lista não ordenada com itens da massa e do recheio |
+| **Ingredientes** | Lista com os itens da massa, do recheio e do chantilly |
 | **Modo de preparo** | Passos do preparo do cupcake, recheio, chantilly e montagem |
 | **Rodapé** | Crédito do curso com ícone decorativo |
 
@@ -43,7 +49,10 @@ Não há dependências para instalar:
 # 1. Clone o repositório
 git clone https://github.com/ademirsandrini/pagina_de_receita.git
 
-# 2. Abra o arquivo index.html no navegador
+# 2. Acesse a pasta
+cd pagina_de_receita
+
+# 3. Abra o arquivo index.html no navegador
 ```
 
 ## 📁 Estrutura de arquivos
@@ -54,9 +63,9 @@ pagina_de_receita/
 ├── style.css           # Estilos da página
 ├── README.md
 └── assets/
-    ├── main-image.jpg  # Foto do cupcake
-    ├── bg.jpg          # Imagem de fundo
-    └── heart.svg       # Ícone do rodapé
+    ├── main-image.jpg  # Foto do cupcake (usada na prévia do README)
+    ├── bg.jpg           # Imagem de fundo da página
+    └── heart.svg        # Ícone do rodapé
 ```
 
 ## 🧭 Status e próximos passos
@@ -64,9 +73,10 @@ pagina_de_receita/
 - [x] Estrutura semântica do conteúdo
 - [x] Lista de ingredientes e texto de preparo
 - [x] Estilização do cartão e da tipografia
+- [x] Publicação da página no GitHub Pages
 - [ ] Responsividade: usar `max-width` e adicionar media queries para telas pequenas
 - [ ] Reorganizar o modo de preparo em lista ordenada de etapas (`<ol>`)
-- [ ] Separar visualmente os ingredientes da massa e do recheio
+- [ ] Separar visualmente os ingredientes da massa, do recheio e do chantilly
 - [ ] Adicionar tópicos (topics) na página do repositório
 
 ## 🎨 Como personalizar
@@ -93,4 +103,3 @@ Distribuído sob a licença **MIT** — utilize e adapte o projeto mantendo os c
 ---
 
 🖥️ Projeto desenvolvido com acompanhamento da [Rocketseat](https://www.rocketseat.com.br/).
-
